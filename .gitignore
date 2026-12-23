@@ -2,3 +2,6 @@
 /node_modules
 *.tgz
 /test-results
+/.claude/*
+!/.claude/settings.json
+!/.claude/hooks/
